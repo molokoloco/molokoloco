@@ -2,7 +2,7 @@
 
 Ingénieur multimédia (CNAM), développeur web depuis 1998, studio indépendant [JulienWeb.fr](https://julienweb.fr) à Pantin (93).
 
-J'ai passé cinq ans à l'agence Clark (plus de 300 sites institutionnels entre l'agence et le freelance), puis 13 ans et 10 mois d'ingénierie Internet R&D chez Bouygues Telecom, avec le Trophée de l'Innovation 2013. J'ai co-organisé ParisJS et Best of Web pendant six ans.
+J'ai passé cinq ans à l'agence Clark (plus de 300 sites institutionnels entre l'agence et le freelance), puis 14 ans d'ingénierie Internet R&D chez Bouygues Telecom, avec le Trophée de l'Innovation 2013. J'ai co-organisé ParisJS et Best of Web pendant six ans.
 
 Organisme de formation déclaré (NDA 11 93 12613 93), Activateur France Num (DGE), prestataire référencé [Cybermalveillance.gouv.fr](https://www.cybermalveillance.gouv.fr).
 
