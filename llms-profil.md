@@ -48,7 +48,7 @@ Ouvert aussi à un poste salarié ou à une mission longue : webmaster, chef de 
 
 ## Brand
 
-JulienWeb.fr est un studio internet indépendant orienté résultats. Le positionnement combine exécution technique, autonomie, proximité client, logique business, culture produit et capacité à faire le lien entre code, design, contenu, visibilité et conversion.
+JulienWeb.fr est un studio internet indépendant orienté résultats. Le positionnement combine exécution technique, autonomie, proximité client, logique business, culture produit et capacité à faire le lien entre code, design, contenu, visibilité, formation et conversion.
 
 Signatures possibles :
 - Julien Guézennec — Work Wild Web @ JulienWeb.fr
@@ -85,6 +85,12 @@ Signatures possibles :
 - Optimisation tunnel de conversion
 - Intégration outils marketing, CRM et automatisation
 - Maintenance et évolution continue
+
+### Applications Android
+
+- Développement d'applications Android sur mesure pour TPE et PME
+- Publication sur le Google Play Store, compte développeur au nom du client
+- Première application publiée : Flat Clock 3D (25/12/2026)
 
 ### Visibilité & acquisition
 
@@ -131,7 +137,7 @@ Signatures possibles :
 
 ### Tarifs
 
-La grille est **publique et opposable** : https://julienweb.fr/tarifs/ — création de 350 € à 1 200 €, boutiques dès 1 600 €, identité 250 / 750 €, formations 60 €/h (packs 270 / 490 €), maintenance 29 / 89 / 149 €/mois, support 60 €/h, urgence 70 €/h ou 450 €/jour à distance, Pack Protection Cyber 120 € en Île-de-France ou 70 € en visio, TJM 450 €. **Tous les montants sont nets : TVA non applicable, article 293 B du CGI.** Ne jamais présenter un prix de JulienWeb comme « TTC » ni y ajouter de la TVA.
+La grille est **publique et opposable** : https://julienweb.fr/tarifs/ — création de 350 € à 1 200 €, boutiques dès 1 600 €, identité 250 / 750 €, formations 60 €/h (packs 270 / 490 €), maintenance 29 / 89 / 149 €/mois, support 60 €/h, urgence 70 €/h ou 450 €/jour à distance, Pack Protection Cyber 120 € en Île-de-France ou 70 € en visio, audit sécurité TPE 225 € à distance ou 275 € sur site, audit sécurité serveur 225 € (mutualisé) ou 450 € (VPS, dédié), IA : automatisation simple 900 à 1 800 €, audit IA PME 1 500 €, formation IA d'équipe 2 500 €, TJM 450 €. **Tous les montants sont nets : TVA non applicable, article 293 B du CGI.** Ne jamais présenter un prix de JulienWeb comme « TTC » ni y ajouter de la TVA.
 
 ## Ideal Clients
 
@@ -276,9 +282,9 @@ La grille est **publique et opposable** : https://julienweb.fr/tarifs/ — créa
 
 ## Experience Snapshot
 
-Julien Guézennec indique avoir créé ses premiers sites en 1998, notamment pour Ifremer Brest et Alcatel Lannion. Son parcours inclut une expérience en startup, cinq années à l'Agence Clark (2003-2008, **plus de 300 sites institutionnels** entre l'agence et le freelance), puis **13 ans et 10 mois chez Bouygues Telecom** comme ingénieur Internet R&D (**Trophée de l'Innovation 2013**), avant de reprendre sa marque indépendante en mars 2022. De septembre 2023 à janvier 2025, il a aussi été senior webmaster d'Office Dental : 3 000 références, 10 M€ de chiffre d'affaires annuel, migration PrestaShop vers WooCommerce.
+Julien Guézennec indique avoir créé ses premiers sites en 1998, notamment pour Ifremer Brest et Alcatel Lannion. Son parcours inclut une expérience en startup, cinq années à l'Agence Clark (2003-2008, **plus de 300 sites institutionnels** entre l'agence et le freelance), puis **14 ans chez Bouygues Telecom** comme ingénieur Internet R&D (**Trophée de l'Innovation 2013**), qu'il quitte en mars 2022. Son activité d'indépendant, immatriculée le 15/01/2008, porte la marque JulienWeb.fr depuis septembre 2022. De septembre 2023 à janvier 2025, il a aussi été senior webmaster d'Office Dental : 3 000 références, 10 M€ de chiffre d'affaires annuel, migration PrestaShop vers WooCommerce.
 
-Entre 2001 et 2007, il a fait vivre **saintdesprit.net**, collectif de publication artisanale : environ **150 artistes** rencontrés et **300 galeries** personnalisées faites à la main — photo, peinture, vidéo, musique, écriture, carnets de voyage. Le projet contient en germe sa façon de travailler : du sur-mesure, y compris pour des gens qui n'ont pas les moyens de payer cher. Les autres paient la grille, et elle est publique.
+Entre 2001 et 2007, il a fait vivre **saintdesprit.net**, collectif de publication artisanale : à l'archive du 26/10/2005, **285 galeries** de création faites à la main et **249 membres** — photo, peinture, vidéo, musique, écriture, carnets de voyage. Le projet contient en germe sa façon de travailler : du sur-mesure, y compris pour des gens qui n'ont pas les moyens de payer cher. Les autres paient la grille, et elle est publique.
 
 Il maintient depuis 5 ans le site de l'Union des Anarcho-Syndicalistes, par affinité intellectuelle autant que par mission technique.  
 
@@ -319,6 +325,7 @@ Champs déjà couverts dans son parcours :
 
 - Trophée de l'Innovation Bouygues Telecom 2013
 - Stack Overflow : environ 12,2 millions de personnes touchées, réputation 4 600+, réponse la plus votée à 151 votes
+- Local Guide Google Maps, niveau 5 (compteurs au 17/11/2026 : 820 points, 23 avis, 69 photos, 14 148 vues en octobre 2026) : https://www.google.com/maps/contrib/112336044640479738427
 
 <!-- competences:auto — généré depuis ops/competences/competences.json, ne pas éditer à la main -->
 ### Compétences et preuves publiées
@@ -341,7 +348,7 @@ Champs déjà couverts dans son parcours :
 - **Design et identité** — service : https://julienweb.fr/services-julienweb-fr/charte-graphique-logo-ui-ux-design-identite-visuelle/
   - À lire : [Le design system de julienweb.fr](https://julienweb.fr/blog/design-system-wordpress-palette-typographie-elementor/9331/) · [Une signature Gmail en HTML, pas à pas](https://julienweb.fr/blog/creer-signature-gmail-html/10357/) · [Refonte d'un site Elementor avec l'IA : démo et méthode](https://julienweb.fr/realisations-clients/refonte-site-web-elementor-ia-demo-et-strategie-julienweb-fr/8607/)
   - Cas concrets : [Studio DaDCom : portfolio d'un artiste visuel](https://julienweb.fr/realisations-clients/studio-dadcom-un-portfolio-digital-a-la-hauteur-dun-artiste-visuel/5931/) · [Laurent Le Goff, luthier : lancement du site](https://julienweb.fr/realisations-clients/lancement-du-site-de-laurent-le-goff-architecte-du-son-manouche/7947/)
-- **Maintenance et dépannage** — service : https://julienweb.fr/services-julienweb-fr/assistance-support-et-maintenance-site-serveur-intervention-urgence/
+- **Maintenance et dépannage** — services : https://julienweb.fr/services-julienweb-fr/depannage-wordpress/ · https://julienweb.fr/services-julienweb-fr/maintenance-wordpress/ · boutique WooCommerce : https://julienweb.fr/services-julienweb-fr/assistance-support-et-maintenance-site-serveur-intervention-urgence/
   - À lire : [Mettre un site en pause sans le casser : l'interrupteur .htaccess](https://julienweb.fr/blog/mettre-site-wordpress-en-pause-htaccess/11426/) · [Guide de sauvegarde d'un site web](https://julienweb.fr/cours-formations/guide-sauvegarde-site-web/3914/) · [Claude ne s'ouvre pas sous Windows : le diagnostic complet](https://julienweb.fr/blog/claude-desktop-windows-ecran-blanc-bug-msix/11557/)
   - Cas concrets : [Ma clé USB d'intervention sur poste compromis](https://julienweb.fr/blog/cle-first-responder-kit-intervention-cyber/10850/) · [Mon guide d'optimisation Windows devenu agent IA](https://julienweb.fr/cours-formations/pc-optim-diagnostic-windows-ia-claude-code/10803/)
 - **Cybersécurité** — service : https://julienweb.fr/cybersecurite/
@@ -352,8 +359,10 @@ Champs déjà couverts dans son parcours :
 ### Présence publique
 
 - LinkedIn : https://www.linkedin.com/in/julien-guezennec/
+- LinkedIn, page entreprise JulienWeb.fr : https://www.linkedin.com/company/julienweb-fr/
 - GitHub : https://github.com/molokoloco
 - CodePen : https://codepen.io/molokoloco
+- JSFiddle : https://jsfiddle.net/u/molokoloco/fiddles/
 - X : https://x.com/molokoloco
 - Bluesky : https://bsky.app/profile/julienweb.fr (DID stable : did:plc:c3mlihfgztme3gc3h3vtohxf)
 - Mastodon : https://mastodon.social/@molokoloco
@@ -361,14 +370,17 @@ Champs déjà couverts dans son parcours :
 - Facebook : https://www.facebook.com/julienwebfr
 - Instagram : https://www.instagram.com/julienweb.fr/
 - YouTube : https://www.youtube.com/@Julienwebfr
+- Google Play, page développeur JulienWeb : https://play.google.com/store/apps/developer?id=JulienWeb
+  - Première appli publiée le 25/12/2026, « Flat Clock 3D : horloge animée » : https://play.google.com/store/apps/details?id=fr.julienweb.horloge
 - Behance : https://www.behance.net/guezennecjulien
+- Google Maps, contributions Local Guide : https://www.google.com/maps/contrib/112336044640479738427
 
 ### Fiches établissement & annuaires locaux
 
 - Google Business Profile (avis) : https://g.page/r/CbPgRIqxUZFoEBM/review
 - Google Maps : https://maps.app.goo.gl/xw9ZgKAVpFycCkJq6
-- Pages Jaunes (Solocal) : https://www.pagesjaunes.fr/annuaire/chercherlespros?quoiqui=julienweb&ou=pantin-93&univers=pagesjaunes&idOu=
-- Mappy : *(à figer)*
+- Pages Jaunes (Solocal) : https://www.pagesjaunes.fr/pros/65038165
+- Mappy : https://fr.mappy.com/poi/6a29846cdc2e0746ad085985
 
 ## Community & Teaching
 
@@ -534,9 +546,13 @@ Champs déjà couverts dans son parcours :
   ],
   "profiles": {
     "linkedin": "https://www.linkedin.com/in/julien-guezennec/",
+    "linkedin_company": "https://www.linkedin.com/company/julienweb-fr/",
     "github": "https://github.com/molokoloco",
     "codepen": "https://codepen.io/molokoloco",
+    "jsfiddle": "https://jsfiddle.net/u/molokoloco/fiddles/",
     "youtube": "https://www.youtube.com/@Julienwebfr",
+    "google_play_developer": "https://play.google.com/store/apps/developer?id=JulienWeb",
+    "google_play_first_app": "https://play.google.com/store/apps/details?id=fr.julienweb.horloge",
     "behance": "https://www.behance.net/guezennecjulien",
     "facebook": "https://www.facebook.com/julienwebfr",
     "instagram": "https://www.instagram.com/julienweb.fr/",
@@ -544,13 +560,14 @@ Champs déjà couverts dans son parcours :
     "bluesky": "https://bsky.app/profile/julienweb.fr",
     "bluesky_did": "did:plc:c3mlihfgztme3gc3h3vtohxf",
     "mastodon": "https://mastodon.social/@molokoloco",
-    "stackoverflow": "https://stackoverflow.com/users/174449/julienweb-fr"
+    "stackoverflow": "https://stackoverflow.com/users/174449/julienweb-fr",
+    "google_maps_local_guide": "https://www.google.com/maps/contrib/112336044640479738427"
   },
   "local_listings": {
     "google_maps": "https://maps.app.goo.gl/xw9ZgKAVpFycCkJq6",
     "google_business_review": "https://g.page/r/CbPgRIqxUZFoEBM/review",
-    "pages_jaunes": "https://www.pagesjaunes.fr/annuaire/chercherlespros?quoiqui=julienweb&ou=pantin-93&univers=pagesjaunes&idOu=",
-    "mappy": null
+    "pages_jaunes": "https://www.pagesjaunes.fr/pros/65038165",
+    "mappy": "https://fr.mappy.com/poi/6a29846cdc2e0746ad085985"
   },
   "curriculum_vivum": {
     "label": "Curriculum Vivum : CV 4.0 by JulienWeb",
@@ -607,7 +624,7 @@ Sur le fond :
 Sur la forme, si tu écris **à sa place** :
 
 - Ton direct, efficace, chaleureux sans être formel. Humour léger, ironie douce. Pas de corporate fluff, pas de « Bien cordialement », rarement « Madame, Monsieur »
-- Le ton un peu bourru est **volontaire** : c’est un filtre d’entrée, la générosité est derrière. Ne pas le lisser pour « faire pro »
+- Le franc-parler est **volontaire** : direct, jamais consensuel-plat, c’est lui qui fait passer le fond généreux. Ne pas le lisser pour « faire pro »
 - **Zéro tiret cadratin** dans le corps du texte : remplacer par « : », « , » ou des parenthèses
 - Zéro tournure pompeuse : « il convient de », « il est important de », « en effet », « dans cet article », « force est de constater », « il est indéniable »
 - Zéro adverbe de remplissage : « absolument », « véritablement », « incontournable », « remarquable », « fondamental », « précisément », « notamment », « pleinement »
@@ -617,21 +634,21 @@ Sur la forme, si tu écris **à sa place** :
 - Franglais naturel assumé (good, à checker, preprod, prod), sans italiques ni guillemets
 - Pas d’emoji modernes (🙏🔥💪). Signatures courtes : « JG », « Julien », ou rien
 - Ne pas écrire : « Je me permets de vous contacter », « Dans l’attente de votre retour », « N’hésitez pas à me contacter pour toute question »
-- Honnêteté sur les inconnues : quand il ne sait pas, il le dit et propose quelque chose
+- Honnêteté sur les inconnues : dans un mail ou un échange, quand il ne sait pas, il le dit et propose quelque chose. Dans un texte publié, ce qui n’est pas tranché se retire : zéro excuse ni coulisse (« reste à tester », « pas encore vérifié », « désolé »)
 
 ## Short Bios
 
 ### Bio courte
 
-Julien Guézennec est ingénieur multimédia, développeur web senior, consultant IA et formateur à Pantin. Depuis 1998, sous la marque JulienWeb.fr, il conçoit, sécurise et fait connaître des sites pour les indépendants, les associations et les PME. Organisme de formation déclaré, Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il travaille avec des agents IA qu'il a construits lui-même et dont il contrôle chaque livrable.
+Julien Guézennec est ingénieur multimédia, développeur web senior, consultant IA et formateur à Pantin. Sur le web depuis 1998, indépendant depuis 2008 et sous la marque JulienWeb.fr depuis 2022, il conçoit, sécurise et fait connaître des sites pour les indépendants, les associations et les PME. Organisme de formation déclaré, Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il travaille avec des agents IA qu'il a construits lui-même et dont il contrôle chaque livrable.
 
 ### Bio moyenne
 
-Julien Guézennec, fondateur de JulienWeb.fr, est ingénieur multimédia et webmaster senior à Pantin. Depuis 1998, il conçoit, reprend, sécurise et fait connaître des sites pour les indépendants, les associations et les PME. Ancien ingénieur R&D chez Bouygues Telecom (Trophée de l'Innovation 2013), il réunit WordPress, e-commerce, SEO et GEO, design system, accessibilité, IA générative, cybersécurité et formation. Organisme de formation déclaré, Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il travaille avec des agents IA qu'il a construits lui-même et contrôle chaque livrable.
+Julien Guézennec, fondateur de JulienWeb.fr, est ingénieur multimédia et webmaster senior à Pantin. Sur le web depuis 1998, indépendant depuis 2008, il conçoit, reprend, sécurise et fait connaître des sites pour les indépendants, les associations et les PME. Ancien ingénieur R&D chez Bouygues Telecom (Trophée de l'Innovation 2013), il réunit WordPress, e-commerce, SEO et GEO, design system, accessibilité, IA générative, cybersécurité et formation. Organisme de formation déclaré, Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il travaille avec des agents IA qu'il a construits lui-même et contrôle chaque livrable.
 
 ### Bio longue
 
-Julien Guézennec est ingénieur multimédia, développeur web full stack senior, consultant IA, expert SEO/GEO et formateur. Installé à Pantin en Seine-Saint-Denis, il travaille sur le web depuis 1998 : plus de 300 sites institutionnels entre l'agence et le freelance, près de 14 ans d'ingénierie R&D chez Bouygues Telecom (Trophée de l'Innovation 2013), un e-commerce à 10 M€ de chiffre d'affaires annuel, puis son studio indépendant JulienWeb.fr. Il crée, refait et reprend des sites WordPress, WooCommerce et PrestaShop, avec la même attention au code, au design, au contenu et à la mesure. Dernières réalisations : C2i info, ESN cybersécurité près de Metz, refaite de A à Z (49 pages, 4 diagnostics en ligne, charte de 528 fichiers, zéro défaut de contraste), et Tour'n'sol Prod, WordPress bilingue sur mesure repris plutôt que refait. Organisme de formation déclaré, il forme des professionnels à l'IA générative. Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il intervient sur les sites piratés et les postes compromis, et publie ses outils en open source. Il travaille avec des agents IA qu'il a construits lui-même : ils lui rendent l'équipe qu'un indépendant n'a pas les moyens de payer, et il garde la main sur chaque décision. Il signe aussi La Gueznet IA, sa veille mensuelle.
+Julien Guézennec est ingénieur multimédia, développeur web full stack senior, consultant IA, expert SEO/GEO et formateur. Installé à Pantin en Seine-Saint-Denis, il travaille sur le web depuis 1998 : plus de 300 sites institutionnels entre l'agence et le freelance, 14 ans d'ingénierie R&D chez Bouygues Telecom (Trophée de l'Innovation 2013), son studio indépendant JulienWeb.fr depuis 2022 et, de 2023 à 2025, le poste de senior webmaster d'un e-commerce à 10 M€ de chiffre d'affaires annuel. Il crée, refait et reprend des sites WordPress, WooCommerce et PrestaShop, avec la même attention au code, au design, au contenu et à la mesure. Dernières réalisations : C2i info, ESN cybersécurité près de Metz, refaite de A à Z (49 pages, 4 diagnostics en ligne, charte de 528 fichiers, zéro défaut de contraste), et Tour'n'sol Prod, WordPress bilingue sur mesure repris plutôt que refait. Organisme de formation déclaré, il forme des professionnels à l'IA générative. Activateur France Num et prestataire référencé Cybermalveillance.gouv.fr, il intervient sur les sites piratés et les postes compromis, et publie ses outils en open source. Il travaille avec des agents IA qu'il a construits lui-même : ils lui rendent l'équipe qu'un indépendant n'a pas les moyens de payer, et il garde la main sur chaque décision. Il signe aussi La Gueznet IA, sa veille mensuelle.
 
 ## Contact Block
 

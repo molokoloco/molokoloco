@@ -72,6 +72,6 @@ Le `llms.txt` dit ce que fait un site, le `llms-full.txt` donne son contenu, le 
 
 ## Curriculum Vivum
 
-J'ai inventé le Curriculum Vivum. Au lieu d'un CV court par poste, je donne tout le parcours, et l'IA de l'employeur garde les expériences qui l'intéressent. PDF de 18 pages, coordonnées à l'intérieur.
+J'ai inventé le Curriculum Vivum. Au lieu d'un CV court par poste, je donne tout le parcours, et l'IA de l'employeur garde les expériences qui l'intéressent. PDF de 19 pages, coordonnées à l'intérieur.
 
 **[Lire le Curriculum Vivum](https://julienweb.fr/intelligence-artificielle/curriculum-vivum-cv-4-0/12594/)**

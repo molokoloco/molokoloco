@@ -14,14 +14,15 @@ CV d'une page : https://julienweb.fr/CV-Julien-Guezennec-2026.pdf
 
 ## Expériences
 
-### Depuis 2022 : indépendant et formateur
+### Depuis 2022 : studio JulienWeb.fr, e-commerce et formation
 
 #### Webmaster freelance, studio JulienWeb.fr
 
 JulienWeb.fr · Freelance · septembre 2022 à aujourd'hui · Pantin
 
-Studio internet indépendant : création et refonte de sites, e-commerce, SEO, IA générative, cybersécurité et formation, pour artisans, commerçants, indépendants, associations et PME. Activateur France Num (DGE), prestataire référencé Cybermalveillance.gouv.fr, organisme de formation déclaré (NDA 11 93 12613 93).
+Studio internet indépendant : création et refonte de sites, e-commerce, SEO, IA générative, cybersécurité et formation, pour artisans, commerçants, indépendants, associations et PME. Activateur France Num (DGE), prestataire référencé Cybermalveillance.gouv.fr, organisme de formation déclaré (NDA 11 93 12613 93). Entreprise individuelle immatriculée le 15/01/2008 (SIREN 510 600 661), sous la marque JulienWeb.fr depuis septembre 2022.
 
+- **Flat Clock 3D** (décembre 2026) : première application Android publiée sur Google Play le 25/12/2026, « Flat Clock 3D : horloge animée ». Fiche : https://play.google.com/store/apps/details?id=fr.julienweb.horloge · page développeur : https://play.google.com/store/apps/developer?id=JulienWeb
 - **Tour'n'sol Prod** (tournsol.net, depuis août 2026) : partenariat d'un an, reprise d'un WordPress bilingue sur mesure, plus de 2 000 dates d'agenda : ménage, sécurité, référencement français et anglais, version téléphone. https://julienweb.fr/realisations-clients/site-tournsol-prod/12301/
 - **C2i info** (c2i-info.net, mai à octobre 2026) : refonte complète de la vitrine d'une ESN cybersécurité de Montigny-lès-Metz : 49 pages modifiables par le client dans Divi, 24 sous-services sur un même gabarit, 4 diagnostics en ligne, charte de 528 fichiers, zéro défaut de contraste au contrôle axe-core. https://julienweb.fr/realisations-clients/site-c2i-info/12509/
 - **NSA Conseil Formation** (nsaformation.fr, 2026) : site d'un organisme de formation, SEO local Pantin et Bobigny, maintenance continue
@@ -57,7 +58,7 @@ Formation WordPress de 4 jours (28 h) pour plusieurs apprenants. Support de cour
 
 #### Ingénieur Internet, cadre principal
 
-Bouygues Telecom · CDI · juin 2008 à mars 2022 (13 ans 10 mois) · Direction de l'Innovation et des Nouvelles Technologies, Labo Innovation et Convergence Internet
+Bouygues Telecom · CDI · juin 2008 à mars 2022 (14 ans) · Direction de l'Innovation et des Nouvelles Technologies, Labo Innovation et Convergence Internet
 
 Production, seul ou en équipe, de prototypes innovants d'interfaces et de WebApps, démontrés au marketing puis industrialisés. Travail avec des directeurs artistiques, développeurs, formateurs, prestataires et freelances. Presque tous ces travaux restent confidentiels.
 
@@ -73,7 +74,7 @@ Production, seul ou en équipe, de prototypes innovants d'interfaces et de WebAp
 
 ### 2012 à 2016 : formateur web vacataire, en parallèle
 
-- **HETIC** (Montreuil, septembre 2014 à novembre 2016) : JavaScript, jQuery, HTML, CSS, 20 jours d'intervention, 50 élèves
+- **HETIC** (Montreuil, septembre 2014 à novembre 2016) : JavaScript, jQuery, HTML, CSS, 20 jours d'intervention par an, 50 élèves par promotion
 - **CIFACOM** (Montreuil, septembre 2013 à mai 2014) : JavaScript et jQuery, 25 jours d'intervention, 50 élèves
 - **CIFACOM** (Montreuil, 2013) : JavaScript et jQuery, 50 élèves
 - **IESA Multimédia** (Paris, octobre à novembre 2012) : interventions de 2 à 3 jours sur HTML5, CSS3, JavaScript et jQuery, plusieurs promotions
@@ -90,7 +91,7 @@ Sites pour PME et indépendants : administration multilingue, CMS, catalogues mu
 
 Agence Clark · CDI · mars 2003 à février 2008 · Paris
 
-Agence web pour PME et PMI, sites institutionnels et de marques. Développement et intégration de plus de 300 sites, en équipe avec direction artistique, intégration et chef de projet.
+Agence web pour PME et PMI, sites institutionnels et de marques. Développement et intégration de sites, en équipe avec la direction artistique et un chef de projet. Plus de 300 sites en tout, entre l'agence et le freelance.
 
 - Création de Virtual Admin, framework maison PHP, JavaScript et CSS pour des interfaces d'administration mutualisées (CMS)
 - Catalogues, paniers et paiement sécurisé, réservation avec paiement en ligne, extranets, comptes utilisateurs, publication multi-supports
@@ -134,13 +135,14 @@ Gestion du site « Cannes 2000 » et montage de 20 clips d'environ une minute en
 
 ## Projets et engagements
 
-- **saintdesprit.net** (2001 à 2007) : collectif de publication artisanale, environ 150 artistes rencontrés et 300 galeries personnalisées faites à la main
+- **saintdesprit.net** (2001 à 2007) : collectif de publication artisanale, environ 150 artistes rencontrés et 285 galeries personnalisées faites à la main (archive du 26/10/2005)
 - **ParisJS** (mars 2011 à 2017) : co-organisateur du meetup JavaScript parisien, jusqu'à 500 participants
 - **Best Of Web** (juin 2015 à 2017) : co-organisateur, une conférence d'une journée avec 450 participants
 - **Union des Anarcho-Syndicalistes** : maintenance du site
 - **La Gueznet IA** : veille mensuelle sur l'IA, https://julienweb.fr/newsletter/
 - **Superprof** : cours particuliers WordPress et IA depuis 2023
 - **Café IA** : communauté
+- **Local Guide Google Maps**, niveau 5 : au 17/11/2026, 820 points, 23 avis, 69 photos, 25 réponses, 17 modifications de fiches, 2 lieux ajoutés, 14 148 vues en octobre 2026, https://www.google.com/maps/contrib/112336044640479738427
 
 ## Formation
 
@@ -156,14 +158,14 @@ Gestion du site « Cannes 2000 » et montage de 20 clips d'environ une minute en
 - 2018 : Architecture Amazon Web Services, Éthique professionnelle
 - 2017 : ReactJS
 - 2016 : Node.js
-- 2013 : Développement mobile multi-plateformes
+- 2013 : Progressive Web App, développement mobile multi-plateformes
 - 2010 : Management de projet
 - 2009 : Prise de parole en public
 
 ## Langues
 
 - Français : langue maternelle
-- Anglais : bon niveau, TOEIC 640
+- Anglais : courant (TOEIC 640)
 - Espagnol : intermédiaire
 
 ## Compétences, tarifs, contact
