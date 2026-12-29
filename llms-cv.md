@@ -138,7 +138,7 @@ Gestion du site « Cannes 2000 » et montage de 20 clips d'environ une minute en
 - **saintdesprit.net** (2001 à 2007) : collectif de publication artisanale, environ 150 artistes rencontrés et 285 galeries personnalisées faites à la main (archive du 26/10/2005)
 - **ParisJS** (mars 2011 à 2017) : co-organisateur du meetup JavaScript parisien, jusqu'à 500 participants
 - **Best Of Web** (juin 2015 à 2017) : co-organisateur, une conférence d'une journée avec 450 participants
-- **Union des Anarcho-Syndicalistes** : maintenance du site
+- **Association** : maintenance du site
 - **La Gueznet IA** : veille mensuelle sur l'IA, https://julienweb.fr/newsletter/
 - **Superprof** : cours particuliers WordPress et IA depuis 2023
 - **Café IA** : communauté

@@ -286,7 +286,7 @@ Julien Guézennec indique avoir créé ses premiers sites en 1998, notamment pou
 
 Entre 2001 et 2007, il a fait vivre **saintdesprit.net**, collectif de publication artisanale : à l'archive du 26/10/2005, **285 galeries** de création faites à la main et **249 membres** — photo, peinture, vidéo, musique, écriture, carnets de voyage. Le projet contient en germe sa façon de travailler : du sur-mesure, y compris pour des gens qui n'ont pas les moyens de payer cher. Les autres paient la grille, et elle est publique.
 
-Il maintient depuis 5 ans le site de l'Union des Anarcho-Syndicalistes, par affinité intellectuelle autant que par mission technique.  
+Il maintient depuis 5 ans le site d'une association.  
 
 ### Projets phares
 
