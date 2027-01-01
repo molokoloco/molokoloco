@@ -356,6 +356,15 @@ Champs déjà couverts dans son parcours :
   - Cas concrets : [« On me surveille au travail » : ce que j'ai trouvé sur le poste](https://julienweb.fr/blog/surveillance-employeur-ordinateur-personnel/10851/) · [Ma clé USB d'intervention sur poste compromis](https://julienweb.fr/blog/cle-first-responder-kit-intervention-cyber/10850/)
 <!-- /competences:auto -->
 
+### Projets open source
+
+- **Fast Web Start** (2011, réécrit fin 2026) : page de démarrage et extension pour Chrome et Firefox, licence MIT, aucune donnée personnelle récupérée par l'extension. Code : https://github.com/molokoloco/FastWebStart · en ligne : https://fastwebstart.julienweb.fr/ · widget d'exemple : https://github.com/molokoloco/fastwebstart-widget-clock
+- **Flat Clock 3D** (décembre 2026) : horloge 3D pour Android, fond d'écran animé et widgets, en Kotlin, licence MIT. Code : https://github.com/molokoloco/flat-clock-3d · présentation : https://julienweb.fr/flat-clock-3d/
+- **htaccess-kill-switch** (2026) : interrupteur marche/arrêt d'un site WordPress en mutualisé. Code : https://github.com/molokoloco/htaccess-kill-switch
+- **cybermalveillance** (2026) : bibliothèque d'outils open source de réponse à incident. Code : https://github.com/molokoloco/cybermalveillance
+- **pc-optim** (2026) : diagnostic Windows en lecture seule, skill Claude Code. Code : https://github.com/molokoloco/pc-optim
+- **Contributions** : 14 pull requests fusionnées dans KC3, langage de programmation de Thomas de Grivel (novembre 2026) ; correctifs et essais proposés à IABSD, son système dérivé d'OpenBSD (décembre 2026)
+
 ### Présence publique
 
 - LinkedIn : https://www.linkedin.com/in/julien-guezennec/
